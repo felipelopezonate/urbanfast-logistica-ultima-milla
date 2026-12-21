@@ -79,11 +79,13 @@ def exportar_reportes_excel(df, carpeta_salida):
         "envios_programados", "envios_entregados", "tiempo_promedio_entrega_hr",
         "incidencias", "vehiculos_en_ruta",
     ]].copy()
-    # alerta operativa: más incidencias que el promedio o entrega
-    # sobre 9 horas (cuartil superior del tiempo)
+    # alerta operativa: el día queda en el 25 % con más incidencias
+    # o en el 25 % con mayor tiempo de entrega (cuartil superior)
+    limite_inc = df["incidencias"].quantile(0.75)
+    limite_tiempo = df["tiempo_promedio_entrega_hr"].quantile(0.75)
     operaciones["alerta"] = (
-        (df["incidencias"] > df["incidencias"].mean())
-        | (df["tiempo_promedio_entrega_hr"] > 9)
+        (df["incidencias"] > limite_inc)
+        | (df["tiempo_promedio_entrega_hr"] > limite_tiempo)
     ).map({True: "Revisar", False: "Normal"})
     operaciones["registro_consistente"] = df["registro_consistente"].map({True: "Sí", False: "No"})
 

@@ -87,7 +87,7 @@ El script vuelve a generar todos los archivos de `outputs/`. Para actualizar el 
 
 | Archivo | Para quién | Contenido |
 |---|---|---|
-| reporte_area_operaciones.xlsx | Área de Operaciones | fecha, centro, zona, envíos programados y entregados, tiempo, incidencias, vehículos, alerta y si el registro es consistente |
+| reporte_area_operaciones.xlsx | Área de Operaciones | fecha, centro, zona, envíos programados y entregados, tiempo, incidencias, vehículos, alerta (día en el 25 % con más incidencias o más horas de entrega) y si el registro es consistente |
 | reporte_area_gestion_control.xlsx | Área de Gestión y Control | fecha, centro, costo diario, cumplimiento, envíos entregados y costo por envío entregado |
 | dashboard_urbanfast.png | Ambas áreas | dashboard exploratorio |
 | calidad_datos.xlsx | Equipo de datos | resultado de cada revisión de calidad |
