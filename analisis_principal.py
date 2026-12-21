@@ -58,11 +58,13 @@ def main():
     prueba_veh = comparar_grupos(cumple["vehiculos_en_ruta"], no_cumple["vehiculos_en_ruta"])
     prueba_tiempo = comparar_grupos(cumple["tiempo_promedio_entrega_hr"],
                                     no_cumple["tiempo_promedio_entrega_hr"])
+    prueba_envios = comparar_grupos(cumple["envios_programados"], no_cumple["envios_programados"])
     resultados = {
         "tiempo_entrega_hr": tiempo,
         "costo_operativo_diario": costo,
         "prueba_t_vehiculos_cumple_vs_no": prueba_veh,
         "prueba_t_tiempo_cumple_vs_no": prueba_tiempo,
+        "prueba_t_envios_programados_cumple_vs_no": prueba_envios,
     }
     guardar_resultados(resultados, f"{SALIDA}/resultados_indicadores.joblib")
     print("\nResultados guardados con Joblib:")

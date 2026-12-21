@@ -80,7 +80,7 @@ El script vuelve a generar todos los archivos de `outputs/`. Para actualizar el 
 - CD Norte es el único centro que cumple el plazo más de la mitad de los días.
 - La zona urbana es la más rápida (5,7 h) y la rural la más lenta (7,0 h). La rural también es la que menos cumple (45 %).
 - El tiempo promedio de entrega es 6,42 horas (IC 95 %: 5,99 a 6,84).
-- Los días que cumplen el plazo tienen algo más de vehículos en ruta (23,3 frente a 20,6), pero la prueba t no alcanza a ser significativa (p = 0,056). El tiempo de entrega tampoco cambia entre los dos grupos (p = 0,625).
+- Los días que cumplen el plazo tienen algo más de vehículos en ruta (23,3 frente a 20,6), pero la prueba t no alcanza a ser significativa (p = 0,056). Tampoco hay diferencia significativa en los envíos programados (256 frente a 272, p = 0,316) ni en el tiempo de entrega (p = 0,625).
 - El costo operativo diario promedio es de unos 3 millones y se mantiene parejo entre meses.
 
 ## Archivos de salida
